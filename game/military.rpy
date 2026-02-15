@@ -3,14 +3,17 @@ label military:
 
     menu:
         "发动全面战争，冒险取胜":
-            $ military_strength += 35
-            $ food -= 25
-            $ diplomacy_points -= 10
-            "全面战争胜利，但损失了大量的粮食，且外交关系变得紧张。"
-            jump check_game_end
+            $ military_strength += 30
+            $ food -= 20
+            $ diplomacy_points -= 5
+            "全面战争获胜，部落威望大增，但后勤压力随之上升。"
+            "{color=#9fe6ff}资源变化：军事 +30，粮食 -20，外交 -5。{/color}"
+            jump resolve_turn
 
         "发动小规模突袭，保存实力":
             $ military_strength += 15
-            $ food -= 10
-            "突袭成功，虽然损失较小，但战果也有限。"
-            jump check_game_end
+            $ food -= 8
+            $ diplomacy_points -= 2
+            "突袭行动顺利，风险可控，但战略收益相对有限。"
+            "{color=#9fe6ff}资源变化：军事 +15，粮食 -8，外交 -2。{/color}"
+            jump resolve_turn

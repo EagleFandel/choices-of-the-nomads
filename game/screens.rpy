@@ -1592,13 +1592,13 @@ screen stats_overlay():
     frame:
         xalign 0.0
         yalign 0.0
-        # 修改 padding 的值，使其成为一个有效的数值或列表
-        padding (10, 10, 10, 10)  # 上、右、下、左四个方向的内边距
-        background "#00000080"  # 半透明背景
+        padding (10, 10, 10, 10)
+        background "#00000080"
         vbox:
             text "粮食: [food]" color "#FFFFFF"
             text "军事力量: [military_strength]" color "#FFFFFF"
             text "外交点数: [diplomacy_points]" color "#FFFFFF"
+            text "当前回合: [turn_count]" color "#FFFFFF"
 
 screen victory_conditions_overlay():
     frame:
@@ -1608,12 +1608,12 @@ screen victory_conditions_overlay():
         background "#00000080"
         vbox:
             text "当前获胜条件：" color "#FFFFFF" size 22
-            if military_strength < 100:
-                text "军事力量 >= 100" color "#FFFFFF"
-            if diplomacy_points < 50:
-                text "外交点数 >= 50" color "#FFFFFF"
-            if food <= 20:
-                text "粮食 > 20" color "#FFFFFF"
+            if military_strength < WIN_MILITARY:
+                text "军事力量 >= [WIN_MILITARY]" color "#FFFFFF"
+            if diplomacy_points < WIN_DIPLOMACY:
+                text "外交点数 >= [WIN_DIPLOMACY]" color "#FFFFFF"
+            if food <= WIN_FOOD_MIN:
+                text "粮食 > [WIN_FOOD_MIN]" color "#FFFFFF"
 
 screen game_over_screen():
     frame:

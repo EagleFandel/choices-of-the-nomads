@@ -2,13 +2,6 @@
 define chief = Character("首领", image="leader.png",color="#c8ffc8")
 define advisor = Character("智者",image="advisor.png" ,color="#ffc8c8")
 
-# 初始化全局变量
-default food = 80  # 粮食，初始值设为 80
-default military_strength = 50  # 军事力量，初始值设为 50
-default diplomacy_points = 20  # 外交点数，初始值设为 20
-default side1_quest_done = False
-default side2_quest_done = False
-
 # 在脚本顶部定义背景图像
 image bg_landscape = "images/bg_landscape.webp"
 

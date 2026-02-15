@@ -4,14 +4,18 @@ label side_quest_wise_man:
     
     menu:
         "接受智者的建议，提升部落治理":
-            $ food += 20
-            "智者的建议帮助你提升了部落的农业生产，粮食储备得到了提高。"
+            $ food += 15
+            $ diplomacy_points += 5
+            "智者提出了新的分配方案，粮食增长，民心也更加稳定。"
+            "{color=#9fe6ff}资源变化：粮食 +15，外交 +5。{/color}"
 
         "拒绝智者的建议，依靠自己的判断":
-            $ diplomacy_points -= 10
-            "你决定依靠自己的判断，继续治理部落。"
+            $ military_strength += 5
+            $ diplomacy_points -= 5
+            "你坚持强硬路线，军心提升，但与周边关系变得更紧张。"
+            "{color=#9fe6ff}资源变化：军事 +5，外交 -5。{/color}"
     $ side1_quest_done = True  # 标记支线任务已完成
-    jump next_stage
+    jump resolve_turn
 
 label side_quest_lost_treasure:
     show advisor at right  # 显示智者的立绘
@@ -19,11 +23,15 @@ label side_quest_lost_treasure:
     
     menu:
         "将宝藏用于军事扩张":
-            $ military_strength += 30
-            "你将宝藏用于扩展军队的武器装备，军事力量得到了增强。"
+            $ military_strength += 25
+            $ food -= 5
+            "你将宝藏投入军备扩张，战力大增，但维护成本也提高了。"
+            "{color=#9fe6ff}资源变化：军事 +25，粮食 -5。{/color}"
 
         "分发财富，安抚民众":
-            $ food += 20
-            "你将财富分发给民众，提升了部落的粮食储备与士气。"
+            $ food += 15
+            $ diplomacy_points += 10
+            "你把财富用于民生与赈济，部落稳定，外交口碑同步提升。"
+            "{color=#9fe6ff}资源变化：粮食 +15，外交 +10。{/color}"
     $ side2_quest_done = True  # 标记支线任务已完成
-    jump next_stage
+    jump resolve_turn
