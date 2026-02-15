@@ -1,0 +1,25 @@
+﻿# Ren'Py generated artifacts
+*.rpyc
+*.rpymc
+*.rpyb
+*.rpa
+
+# Runtime caches and saves
+game/cache/
+game/saves/
+
+# Runtime logs
+log.txt
+errors.txt
+traceback.txt
+
+# Build/dist outputs
+*-dists/
+archived/
+
+# Sensitive keys
+*.keystore
+
+# Editor/OS
+.vscode/
+Thumbs.db

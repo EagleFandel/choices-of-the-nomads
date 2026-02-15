@@ -1,0 +1,24 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": "3",
+    "icon_name": "\u620e\u72c4\u6289\u62e9\uff1a\u4e71\u4e16\u4e2d\u7684\u6289\u62e9",
+    "include_pil": false,
+    "include_sqlite": false,
+    "layout": null,
+    "name": "\u620e\u72c4\u6289\u62e9\uff1a\u4e71\u4e16\u4e2d\u7684\u6289\u62e9",
+    "numeric_version": 1,
+    "orientation": "sensorLandscape",
+    "package": "com.choicesofthenomads.program",
+    "permissions": [
+        "VIBRATE",
+        "INTERNET"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": false,
+    "update_icons": true,
+    "update_keystores": true,
+    "version": "1.0"
+}
